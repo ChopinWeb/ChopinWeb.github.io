@@ -224,6 +224,7 @@
                 181,
                 136,
                 429,
+                437,
                 88,
                 204,
                 28,
@@ -6404,11 +6405,24 @@
                     "mean_density": 5.911
                 }
             ]
+        },
+        {
+            "ID": 437,
+            "name": "リミックス18（リズム天国ミラクルスターズ）",
+            "drive_id": "1yPvoLBTsDYMRceQzc4Z2HeLimjDoMPwv",
+            "score_info": [
+                {
+                    "course": 3,
+                    "star": 10,
+                    "combo": 905,
+                    "mean_density": 6.238
+                }
+            ]
         }
     ],
     "Information": {
         "max_folder_ID": 47,
-        "max_item_ID": 436,
+        "max_item_ID": 437,
         "course_name": [
             "かんたん",
             "ふつう",
